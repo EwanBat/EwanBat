@@ -1,9 +1,6 @@
 ## My name is Ewan BATAILLE
 
--M2 student in **Plasma Physics and Fusion** at *Université Paris-Saclay*  
--Interested in **computation** and **simulation** of physics equations  
--Soon diving into **astrophysics**, **solar wind**, and **turbulence**  
--You can contact me at [ewan.bataille@universite-paris-saclay.fr]
+Phd student at Laboratoire de Physique des Plasmas.
 
 ---
 
